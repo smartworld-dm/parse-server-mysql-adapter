@@ -56,7 +56,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # Emacs
 *~
@@ -65,7 +64,6 @@ typings/
 .idea
 
 # visual studio code
-.vscode
 
 # Babel.js
 lib/
@@ -76,3 +74,7 @@ lib/
 # Folder created by FileSystemAdapter
 /files
 
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat

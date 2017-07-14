@@ -6,7 +6,7 @@
   "scripts": {
     "lint": "eslint --cache ./",
     "lint:fix": "eslint --fix ./",
-    "build": "babel src/ -d lib/ --copy-files",
+    "build": "node init && babel src/ -d lib/ --copy-files",
     "test": "TESTING=1 nyc jasmine",
     "pretest": "npm run lint",
     "prepublish": "npm run build"
