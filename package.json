@@ -6,7 +6,7 @@
   "scripts": {
     "lint": "eslint --cache ./",
     "lint:fix": "eslint --fix ./",
-    "build": "babel src/ -d lib/ --copy-files",
+    "build": "node init && babel src/ -d lib/ --copy-files",
     "test": "TESTING=1 nyc jasmine",
     "pretest": "npm run lint",
     "prepublish": "npm run build"
@@ -49,7 +49,7 @@
     "babel-preset-stage-0": "6.24.1",
     "babel-register": "6.24.1",
     "codecov": "^2.2.0",
-    "eslint": "^4.2.0",
+    "eslint": "^4.16.0",
     "eslint-config-airbnb-base": "^11.2.0",
     "eslint-plugin-flowtype": "^2.35.0",
     "eslint-plugin-import": "^2.7.0",
